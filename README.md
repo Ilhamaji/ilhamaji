@@ -1,6 +1,6 @@
 <div align="left">
   <img src="https://komarev.com/ghpvc/?username=ilhamaji&label=Profile%20Views&color=0e75b6&style=flat-square" alt="ilhamaji" />
-  <h1>Hi 👋, I'm Ilham Aji</h1>
+  <h1>Hi👋, I'm Ilham Aji</h1>
   <p><b>CS Fresh Graduate | Full-Stack Developer | Tech Enthusiast</b></p>
   
   <a href="mailto:ilhmsap@gmail.com">
